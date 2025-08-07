@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer components{
+    .custom-container{
+        @apply mx-auto px-5;
+        padding:1.25rem
+
+    }
+}
